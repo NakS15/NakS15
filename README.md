@@ -2,7 +2,7 @@
 
 # Hi, I'm Nakul Bukkawar 👋
 
-### Full-Stack & GenAI Engineer · Nagpur, India
+### Full-Stack & AI Engineer · Nagpur, India
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-nakulbukkawar--portfolio.vercel.app-2dd4bf?style=for-the-badge&logo=vercel&logoColor=white)](https://nakulbukkawar-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nakul--bukkawar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nakul-bukkawar-115a89204/)
